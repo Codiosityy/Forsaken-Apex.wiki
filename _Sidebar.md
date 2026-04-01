@@ -1,14 +1,16 @@
-**[🏠 Home](Home)** | **[📄 README](https://github.com/Codiosityy/Forsaken-Apex)**
+## 🔬 Forsaken-Apex Wiki
+
+**[🏠 Home](Home)** · **[📦 Repo](https://github.com/Codiosityy/Forsaken-Apex)**
 
 ---
 
-**Getting Started**
+### 🚀 Getting Started
 - [Introduction](Introduction)
 - [Overview](Overview)
 
 ---
 
-**🏗️ Core System**
+### 🏗️ Core System
 - [Core Training System](Core_Training_System)
 - [Model Architecture](Model_Architecture)
 - [Progressive Training Strategy](Progressive_Training_Strategy)
@@ -16,18 +18,18 @@
 
 ---
 
-**🔬 Evaluation**
+### 🔬 Evaluation
 - [Evaluation Framework](Model_Evaluation_Framework)
-- [Test 1: Feature Learning](Test_1_Feature_Learning_Validation)
-- [Test 2: Cross-Validation](Test_2_Cross-Validation_Performance)
-- [Test 3: Confidence Calibration](TEST_3_CONFIDENCE_CALIBRATION_ANALYSIS)
-- [Test 4: Perturbation Robustness](Test-4-Perturbation-Robustness)
-- [Test 5: Entropy Analysis](TEST_5_ENTROPY-BASED_UNCERTAINTY_QUANTIFICATION)
 - [Final Evaluation](FINAL_EVALUATION)
+- [Test 1 — Feature Learning](Test_1_Feature_Learning_Validation)
+- [Test 2 — Cross-Validation](Test_2_Cross-Validation_Performance)
+- [Test 3 — Confidence Calibration](TEST_3_CONFIDENCE_CALIBRATION_ANALYSIS)
+- [Test 4 — Perturbation Robustness](Test-4-Perturbation-Robustness)
+- [Test 5 — Entropy Analysis](TEST_5_ENTROPY-BASED_UNCERTAINTY_QUANTIFICATION)
 
 ---
 
-**🗂️ Preprocessing**
+### 🗂️ Preprocessing
 - [Data Preprocessing Pipeline](Data-Preprocessing-Pipeline)
 - [Dataset Organization](Dataset_Organization_Seggregate_Dataset.py)
 - [Grayscale Conversion](Grayscale_Conversion)
@@ -35,7 +37,7 @@
 
 ---
 
-**🛠️ Utilities**
+### 🛠️ Utilities
 - [Utility Tools](Utility_Tools)
 - [Dataset Inspection](Dataset-Inspection-Tool-(load_dataset.py))
 - [Dataset Sampling](Dataset-Sampling-Tool)
@@ -44,8 +46,8 @@
 
 ---
 
-**🔁 Alternative Approaches**
-- [Alternative Approaches](Alternative-Training-Approaches)
+### 🔁 Alternative Approaches
+- [Overview of Alternatives](Alternative-Training-Approaches)
 - [CNN-SVM Ensemble](CNN-SVM_Ensemble_Approach_train1.py)
 - [Two-Phase Training](Two-Phase_Training_with_Class_Balancing_train2.py)
 - [Kaggle Notebook](Kaggle-Notebook-Implementation)
